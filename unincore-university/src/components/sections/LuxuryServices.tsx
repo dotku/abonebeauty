@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 export default function LuxuryServices() {
-  const [selectedService, setSelectedService] = useState(null);
+  const [selectedService, setSelectedService] = useState<string | null>(null);
 
   const luxuryServices = [
     {
