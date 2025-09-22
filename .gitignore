@@ -1,0 +1,6 @@
+node_modules
+.next# Node modules
+node_modules/
+*/node_modules/
+**/node_modules/
+unicore-university/node_modules/

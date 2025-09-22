@@ -96,7 +96,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <h3 className="text-2xl font-bold bg-gradient-to-r from-rose-400 to-pink-400 bg-clip-text text-transparent mb-4">
-                UNICORE UNIVERSITY
+                UNINCORE UNIVERSITY
               </h3>
               <p className="text-gray-400 mb-4">
                 Your premier destination for beauty education, professional training, and industry expertise.
@@ -140,7 +140,7 @@ export default function Home() {
           </div>
 
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Unicore University. All rights reserved. | Privacy Policy | Terms of Service</p>
+            <p>&copy; 2024 Unincore University. All rights reserved. | Privacy Policy | Terms of Service</p>
           </div>
         </div>
       </footer>
